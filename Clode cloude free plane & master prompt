@@ -1,0 +1,26 @@
+# Animated Shorts & AI Agent Workflows
+
+A curated collection of structured prompts, animation production workflows, and setup guides for creating short-form animated stories and streamlining AI-assisted content creation.
+
+## Repository Structure
+
+- **`prompts/version-6-master-prompt.md`** — Step-by-step producer workflow for building viral-style animated story shorts (flat 2D characters in a 3D toon world using Three.js and Remotion), including story ideation, script writing, shot planning, iterative version tracking (`v1` to `v6`), and visual metric checks.
+- **`guides/stickman-animation-engine.md`** — Dual workflow guide covering:
+  1. **Coding Agent Pipeline**: Automated Three.js + Playwright frame rendering, audio/voiceover alignment, shot planning (`PLAN.md`), character/world rules, sound mixing, and QA checks.
+  2. **Manual Generation Workflow**: Prompt templates for consistent character sheets, timed 15-second scene breakdowns, voiceover assembly, and thumbnails.
+- **`guides/claude-code-ecc-setup.md`** — Reference setup steps and commands for configuring agent skills, hooks, and project rules in Claude Code.
+
+## Key Focus Areas
+
+- **Short-Form Story Pacing**: Strict 3–4 second shot limits, continuous camera movement, and structured hook-to-twist storytelling.
+- **Character & Visual Consistency**: Reference-driven character sheets, clean 2D hand-drawn aesthetics, and repeatable scene templates.
+- **Lightweight Workflows**: Designed to run smoothly on accessible setups without heavy desktop animation suites.
+
+## Credits & References
+
+- Workflows and prompt templates compiled for educational and personal experimentation.
+- References open-source ecosystem tools such as Three.js, Playwright, and community agent configurations (`affaan-m/ECC`).
+
+## License
+
+Licensed under the [MIT License](LICENSE).
